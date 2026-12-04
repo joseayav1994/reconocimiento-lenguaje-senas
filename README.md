@@ -183,11 +183,12 @@ Antes de publicar el repositorio como público, confirmar que todos los integran
 
 ## 10. Equipo
 
-| Integrante | Responsabilidad |
+| Integrante |  |
 |---|---|
-| [Nombre del integrante 1] | [Responsabilidad] |
-| [Nombre del integrante 2] | [Responsabilidad] |
-| [Nombre del integrante 3] | [Responsabilidad] |
+| [Jose Forero] |  |
+| [Nelson Cardenas] |  |
+| [Mario florez] |  |
+| [Yohan ayala] |  |
 
 ## 11. Historial de cambios
 
