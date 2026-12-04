@@ -1,0 +1,7 @@
+# Versiones sin fijar inicialmente: validar compatibilidad con Raspberry Pi OS/Python.
+opencv-python
+mediapipe
+numpy
+scikit-learn
+joblib
+Pillow
